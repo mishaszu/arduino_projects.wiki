@@ -1,5 +1,3 @@
-#Potentiometer
-
 ## INTRO
 Equipment:
 - Arduino board
