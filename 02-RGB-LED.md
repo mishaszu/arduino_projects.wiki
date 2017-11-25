@@ -16,7 +16,18 @@ You can see that on this pinout schematic:
 ![Image](https://www.mbeckler.org/microcontrollers/rgb_led/led_pinout.png)
 
 If you use just RGB LED you need to attach a 1k resistor to every anode. If you use RGB LED module you can leave this step (module includes resistors).
+Setup:
+```
+#define red 5
+#define green 6
+#define blue 7
 
+void setup(){
+ pinMode(red, OUTPUT);
+ pinMode(green, OUTPUT);
+ pinMode(blue, OUTPUT);
+}
+```
 To light single color:
 ```
 digitalWrite(red, HIGH);
