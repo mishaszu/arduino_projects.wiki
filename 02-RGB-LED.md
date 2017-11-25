@@ -15,7 +15,7 @@ RGB LED is 3 color LED light with common cathode.
 You can see that on this pinout schematic:
 ![Image](https://www.mbeckler.org/microcontrollers/rgb_led/led_pinout.png)
 
-If you use just RGB LED you need to attach a 1k resistor to every anode. If you use RGB LED module you can leave this step (module include resistors).
+If you use just RGB LED you need to attach a 1k resistor to every anode. If you use RGB LED module you can leave this step (module includes resistors).
 
 To light single color:
 ```
